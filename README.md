@@ -1,5 +1,8 @@
 # Space-Satellites-Py
 
+On February 10, 2009, Iridium 33 and Kosmos 2251, two satellites collided above Siberia, leading to the generation of thousands of trackable debris fragments and their destruction. This event emphasized the need to predict close approaches and track the orbits of satellites.
+
+
 This is my final project for a Python class. I developed this to combine my interests in Remote Sensing with coding. I want to:
 
 - Add satellites to a 2D diagram of Earth and model their orbital path, adjust speeds and locations, and show positioning.
